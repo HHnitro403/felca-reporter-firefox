@@ -3,6 +3,12 @@
   "name": "FELCA Reporter",
   "version": "4.0.0",
   "description": "Denuncie vídeos +18 sem restrição de idade no YouTube, conforme a Lei nº 15.211/2025 (Lei Felca).",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "felca-reporter@felca.org",
+      "strict_min_version": "128.0"
+    }
+  },
   "permissions": [
     "scripting",
     "storage",
@@ -20,7 +26,8 @@
     }
   },
   "background": {
-    "service_worker": "background.js"
+    "service_worker": "background.js",
+    "scripts": ["background.js"]
   },
   "content_scripts": [
     {
